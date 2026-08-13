@@ -1,0 +1,3 @@
+Skill: Docker
+Predicted High Skill Gap: 1
+Model Accuracy: 1.0000
